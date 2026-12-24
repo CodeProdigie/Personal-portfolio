@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ngeh Brandon Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+<nav>
+  <a class="logo" href="#top">CodeProdigie</a>
+  <div><a href="#work">Work</a><a href="#repos">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+</nav>
+<main id="top">
+  <section class="hero">
+    <div class="wrap heroGrid">
+      <div>
+        <h1>Ngeh Brandon</h1>
+        <p class="role">Senior full-stack developer</p>
+        <p class="lead">I build web and mobile products with React, Next.js, Node.js and React Native, and put AI to work inside them.</p>
+        <p class="cta"><a class="btn solid" href="#work">See my work</a><a class="btn" href="https://github.com/CodeProdigie">GitHub profile</a></p>
+      </div>
+      <div class="portrait">
+        <div class="frame"><img src="img/brandon.jpg" width="720" height="960" alt="Ngeh Brandon in a navy suit"></div>
+        <img class="float f1" src="logos/react.svg" alt=""><img class="float f2" src="logos/nextjs.svg" alt=""><img class="float f3" src="logos/node.svg" alt=""><img class="float f4" src="logos/mongodb.svg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="wrap">
+    <h2>Featured work</h2>
+    <p class="sub">Products with real architecture behind them.</p>
+    <div id="featured" class="grid"></div>
+  </section>
+
+  <section id="repos" class="wrap">
+    <h2>More projects</h2>
+    <p class="sub">Apps, sites and practice builds from my public repositories.</p>
+    <div id="filters" role="group" aria-label="Filter repositories"></div>
+    <div id="list" class="grid"></div>
+  </section>
+
+  <section id="skills" class="wrap">
+    <h2>Skills</h2>
+    <h3 class="group">Frontend</h3>
+    <ul class="logos"><li><img src="logos/react.svg" alt="" loading="lazy">React</li><li><img src="logos/nextjs.svg" alt="" loading="lazy">Next.js</li><li><img src="logos/typescript.svg" alt="" loading="lazy">TypeScript</li><li><img src="logos/javascript.svg" alt="" loading="lazy">JavaScript</li><li><img src="logos/tailwind.svg" alt="" loading="lazy">Tailwind CSS</li><li><img src="logos/html.svg" alt="" loading="lazy">HTML5</li><li><img src="logos/css.svg" alt="" loading="lazy">CSS3</li><li><img src="logos/framer.svg" alt="" loading="lazy">Framer Motion</li><li><img src="logos/bootstrap.svg" alt="" loading="lazy">Bootstrap</li></ul>
+    <h3 class="group">Mobile</h3>
+    <ul class="logos"><li><img src="logos/react.svg" alt="" loading="lazy">React Native</li><li><img src="logos/expo.svg" alt="" loading="lazy">Expo</li></ul>
+    <h3 class="group">Backend</h3>
+    <ul class="logos"><li><img src="logos/node.svg" alt="" loading="lazy">Node.js</li><li><img src="logos/express.svg" alt="" loading="lazy">Express</li><li><img src="logos/php.svg" alt="" loading="lazy">PHP</li><li><img src="logos/socketio.svg" alt="" loading="lazy">Socket.IO</li></ul>
+    <h3 class="group">Data and auth</h3>
+    <ul class="logos"><li><img src="logos/mongodb.svg" alt="" loading="lazy">MongoDB</li><li><img src="logos/mongoose.svg" alt="" loading="lazy">Mongoose</li><li><img src="logos/mysql.svg" alt="" loading="lazy">MySQL</li><li><img src="logos/firebase.svg" alt="" loading="lazy">Firebase</li><li><img src="logos/clerk.svg" alt="" loading="lazy">Clerk</li><li><img src="logos/jwt.svg" alt="" loading="lazy">JWT</li><li><img src="logos/cloudinary.svg" alt="" loading="lazy">Cloudinary</li></ul>
+    <h3 class="group">AI</h3>
+    <ul class="logos"><li><img src="logos/gemini.svg" alt="" loading="lazy">Gemini</li><li><img src="logos/openrouter.svg" alt="" loading="lazy">OpenRouter</li><li><img src="logos/elevenlabs.svg" alt="" loading="lazy">ElevenLabs</li><li><img src="logos/python.svg" alt="" loading="lazy">Python</li></ul>
+  </section>
+
+  <section id="map" class="wrap">
+    <h2>Project map</h2>
+    <figure>
+      <canvas id="scene" aria-label="Rotating 3D network of projects"></canvas>
+      <figcaption id="pick" aria-live="polite">Drag to rotate. Tap a point to see a project.</figcaption>
+    </figure>
+  </section>
+
+  <section id="contact" class="wrap">
+    <h2>Let's build something</h2>
+    <p class="sub">I'm open to open-source projects and ambitious product work.</p>
+    <p class="mail"><span id="email">codeprodigie@gmail.com</span><button class="btn solid" id="copy">Copy email</button></p>
+  </section>
+</main>
+<footer class="wrap">© 2026 Ngeh Brandon</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</html>
